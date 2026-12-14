@@ -1,17 +1,23 @@
 services:
   - type: web
-    name: tarsila-test-studio
+    name: copilot-ai-test-studio
     runtime: docker
     plan: starter
     healthCheckPath: /healthz
     envVars:
-      - key: STUDIO_PASSWORD
-        generateValue: true
-      - key: PUBLIC_ORIGIN
+      - key: ADMIN_EMAIL
         sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
       - key: DATA_DIR
         value: /var/data
+      - key: COOKIE_SECURE
+        value: true
+      - key: PUBLIC_ORIGIN
+        sync: false
     disk:
-      name: tarsila-data
+      name: copilot-studio-data
       mountPath: /var/data
       sizeGB: 1

@@ -1,0 +1,13 @@
+services:
+  studio:
+    build: .
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      DATA_DIR: /data
+    ports:
+      - '127.0.0.1:3030:3030'
+    volumes:
+      - studio_data:/data
+volumes:
+  studio_data:

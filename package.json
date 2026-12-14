@@ -1,12 +1,1 @@
-{
-  "name": "tarsila-test-studio",
-  "version": "1.1.0",
-  "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "^5.1.0",
-    "playwright": "1.51.1"
-  }
-}
+{"name":"copilot-ai-test-studio","version":"2.0.0","private":true,"engines":{"node":">=22.13"},"scripts":{"start":"node --env-file-if-exists=.env server.js","test":"node --test test.js"},"dependencies":{"playwright":"^1.51.1"}}
