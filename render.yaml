@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: tarsila-test-studio
+    runtime: docker
+    plan: starter
+    healthCheckPath: /healthz
+    envVars:
+      - key: STUDIO_PASSWORD
+        generateValue: true
+      - key: PUBLIC_ORIGIN
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: tarsila-data
+      mountPath: /var/data
+      sizeGB: 1
